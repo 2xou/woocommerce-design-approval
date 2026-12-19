@@ -1,0 +1,29 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile translations
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq gettext
+          msgfmt languages/woocommerce-design-approval-ar.po -o languages/woocommerce-design-approval-ar.mo
+      - name: Build plugin ZIP
+        run: |
+          mkdir -p build/woocommerce-design-approval
+          rsync -a --exclude '.git' --exclude '.github' --exclude 'build' --exclude 'tests' ./ build/woocommerce-design-approval/
+          cd build && zip -r ../woocommerce-design-approval-${{ github.ref_name }}.zip woocommerce-design-approval
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: woocommerce-design-approval-${{ github.ref_name }}.zip
+          generate_release_notes: true
