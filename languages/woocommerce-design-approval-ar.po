@@ -1,0 +1,369 @@
+# Arabic translation for WooCommerce Design Approval.
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce Design Approval 0.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/2xou\n"
+"POT-Creation-Date: 2026-12-19 19:39+0000\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#: woocommerce-design-approval.php:68
+msgid ""
+"WooCommerce Design Approval requires WooCommerce to be installed and active."
+msgstr "تتطلب إضافة اعتماد التصميم تثبيت WooCommerce وتفعيله."
+
+#: includes/class-wda-admin-order.php:38
+msgid "Design approval"
+msgstr "اعتماد التصميم"
+
+#: includes/class-wda-admin-order.php:77
+msgid "No items in this order require design approval."
+msgstr "لا توجد عناصر في هذا الطلب تتطلب اعتماد تصميم."
+
+#: includes/class-wda-admin-order.php:91
+msgid "No design uploaded yet. The customer was emailed a secure upload link."
+msgstr "لم يُرفع تصميم بعد. أُرسل للعميل رابط رفع آمن بالبريد."
+
+#: includes/class-wda-admin-order.php:103
+#, php-format
+msgid "Version %d"
+msgstr "النسخة %d"
+
+#: includes/class-wda-admin-order.php:107
+msgid "View full design"
+msgstr "عرض التصميم كاملًا"
+
+#: includes/class-wda-admin-order.php:116
+msgid "Review history"
+msgstr "سجل المراجعة"
+
+#: includes/class-wda-admin-order.php:121
+#, php-format
+msgid "(version %d)"
+msgstr "(النسخة %d)"
+
+#: includes/class-wda-admin-order.php:133
+msgid "Review decision"
+msgstr "قرار المراجعة"
+
+#: includes/class-wda-admin-order.php:138
+msgid "Note to customer (for revision request or rejection)"
+msgstr "ملاحظة للعميل (عند طلب تعديل أو الرفض)"
+
+#: includes/class-wda-admin-order.php:141
+msgid "Approve design"
+msgstr "اعتماد التصميم"
+
+#: includes/class-wda-admin-order.php:142
+msgid "Request revision"
+msgstr "طلب تعديل"
+
+#: includes/class-wda-admin-order.php:143
+msgid "Reject & cancel order"
+msgstr "رفض وإلغاء الطلب"
+
+#: includes/class-wda-admin-order.php:157
+msgid "Design uploaded"
+msgstr "تم رفع التصميم"
+
+#: includes/class-wda-admin-order.php:158
+#: includes/class-wda-order-statuses.php:52
+#: includes/class-wda-order-statuses.php:77
+#: includes/class-wda-order-statuses.php:84
+msgid "Design approved"
+msgstr "تم اعتماد التصميم"
+
+#: includes/class-wda-admin-order.php:159
+msgid "Revision requested"
+msgstr "تم طلب تعديل"
+
+#: includes/class-wda-admin-order.php:160
+msgid "Design rejected"
+msgstr "تم رفض التصميم"
+
+#: includes/class-wda-admin-order.php:161
+msgid "Upload link emailed to customer"
+msgstr "أُرسل رابط الرفع للعميل بالبريد"
+
+#: includes/class-wda-admin-order.php:172
+msgid "You are not allowed to review designs."
+msgstr "ليس لديك صلاحية مراجعة التصاميم."
+
+#: includes/class-wda-admin-order.php:178
+msgid "Order not found."
+msgstr "لم يتم العثور على الطلب."
+
+#: includes/class-wda-admin-order.php:190
+msgid "Design approved by store."
+msgstr "اعتمد المتجر التصميم."
+
+#: includes/class-wda-admin-order.php:197
+msgid "Design revision requested."
+msgstr "طلب المتجر تعديل التصميم."
+
+#: includes/class-wda-admin-order.php:206
+msgid "Design rejected by store."
+msgstr "رفض المتجر التصميم."
+
+#: includes/class-wda-admin-order.php:211
+msgid "Unknown review decision."
+msgstr "قرار مراجعة غير معروف."
+
+#: includes/class-wda-cart-checkout.php:66
+msgid "Uploading design…"
+msgstr "جارٍ رفع التصميم…"
+
+#: includes/class-wda-cart-checkout.php:67
+msgid "Design uploaded. You can place your order now."
+msgstr "تم رفع التصميم. يمكنك إتمام الطلب الآن."
+
+#: includes/class-wda-cart-checkout.php:68
+msgid ""
+"Upload failed. Please try a JPG, PNG, GIF, WebP or PDF file up to 10 MB."
+msgstr "فشل الرفع. جرّب ملف JPG أو PNG أو GIF أو WebP أو PDF بحد أقصى 10 ميغابايت."
+
+#: includes/class-wda-cart-checkout.php:85
+msgid "Design"
+msgstr "التصميم"
+
+#: includes/class-wda-cart-checkout.php:86
+msgid "Upload at checkout, reviewed before production"
+msgstr "يُرفع عند إتمام الطلب ويُراجع قبل التنفيذ"
+
+#: includes/class-wda-cart-checkout.php:102 includes/class-wda-emails.php:108
+#: includes/class-wda-revision.php:68
+msgid "Upload your design"
+msgstr "ارفع تصميمك"
+
+#: includes/class-wda-cart-checkout.php:103
+msgid ""
+"These items are made from your design. Upload JPG, PNG, GIF, WebP or PDF "
+"files (max 10 MB). We review every design before production."
+msgstr ""
+"هذه المنتجات تُنفذ من تصميمك. ارفع ملفات JPG أو PNG أو GIF أو WebP أو PDF "
+"(بحد أقصى 10 ميغابايت). نراجع كل تصميم قبل التنفيذ."
+
+#: includes/class-wda-cart-checkout.php:109
+msgid "Design uploaded:"
+msgstr "تم رفع التصميم:"
+
+#: includes/class-wda-cart-checkout.php:110
+msgid "Choose a file to replace it, or leave empty to keep it."
+msgstr "اختر ملفًا لاستبداله، أو اتركه فارغًا للإبقاء عليه."
+
+#: includes/class-wda-cart-checkout.php:164
+msgid "This cart item does not need a design upload."
+msgstr "هذا المنتج في السلة لا يحتاج رفع تصميم."
+
+#: includes/class-wda-cart-checkout.php:167 includes/class-wda-helpers.php:143
+#: includes/class-wda-revision.php:122
+msgid "Please choose a design file to upload."
+msgstr "يرجى اختيار ملف تصميم لرفعه."
+
+#: includes/class-wda-cart-checkout.php:172
+msgid "Too many uploads in this session. Please contact the store."
+msgstr "عدد كبير من عمليات الرفع في هذه الجلسة. تواصل مع المتجر."
+
+#: includes/class-wda-cart-checkout.php:217
+#, php-format
+msgid "Please upload your design for \"%s\"."
+msgstr "يرجى رفع تصميمك لمنتج \"%s\"."
+
+#: includes/class-wda-cart-checkout.php:332
+msgid "Design uploaded and waiting for review."
+msgstr "تم رفع التصميم وهو بانتظار المراجعة."
+
+#: includes/class-wda-emails.php:64
+#, php-format
+msgid "Your design for order #%s was approved"
+msgstr "تم اعتماد تصميمك للطلب #%s"
+
+#: includes/class-wda-emails.php:65
+msgid ""
+"Good news: we reviewed your design and approved it. Your order will now move "
+"into production."
+msgstr "خبر سار: راجعنا تصميمك واعتمدناه. سيبدأ تنفيذ طلبك الآن."
+
+#: includes/class-wda-emails.php:83
+#, php-format
+msgid "A change is needed to your design for order #%s"
+msgstr "يلزم تعديل تصميمك للطلب #%s"
+
+#: includes/class-wda-emails.php:84
+msgid "We reviewed your design and need a small change before production:"
+msgstr "راجعنا تصميمك ونحتاج تعديلًا بسيطًا قبل التنفيذ:"
+
+#: includes/class-wda-emails.php:88
+msgid "Upload the revised design"
+msgstr "ارفع التصميم المعدّل"
+
+#: includes/class-wda-emails.php:89 includes/class-wda-emails.php:109
+msgid "This link works without an account and expires in 14 days."
+msgstr "يعمل هذا الرابط بدون حساب وينتهي خلال 14 يومًا."
+
+#: includes/class-wda-emails.php:106
+#, php-format
+msgid "Please upload your design for order #%s"
+msgstr "يرجى رفع تصميمك للطلب #%s"
+
+#: includes/class-wda-emails.php:107
+msgid ""
+"Your order includes a custom product. Please upload your design so we can "
+"review it before production:"
+msgstr "يتضمن طلبك منتجًا مخصصًا. يرجى رفع تصميمك لنراجعه قبل التنفيذ:"
+
+#: includes/class-wda-emails.php:126
+#, php-format
+msgid "About your design for order #%s"
+msgstr "بخصوص تصميمك للطلب #%s"
+
+#: includes/class-wda-emails.php:127
+msgid ""
+"We are sorry, but we cannot produce the design you uploaded, so this order "
+"has been cancelled."
+msgstr "نعتذر، لا يمكننا تنفيذ التصميم الذي رفعته، لذا تم إلغاء هذا الطلب."
+
+#: includes/class-wda-emails.php:131
+msgid ""
+"If you paid already, we will contact you about your refund. You are welcome "
+"to place a new order with a different design."
+msgstr ""
+"إذا كنت قد دفعت، سنتواصل معك بخصوص الاسترداد. يمكنك طلب منتج جديد بتصميم "
+"مختلف."
+
+#: includes/class-wda-emails.php:146
+#, php-format
+msgid "Design version %1$d uploaded for order #%2$s"
+msgstr "تم رفع نسخة التصميم %1$d للطلب #%2$s"
+
+#: includes/class-wda-emails.php:147
+msgid "A customer design is waiting for your review."
+msgstr "يوجد تصميم عميل بانتظار مراجعتك."
+
+#: includes/class-wda-emails.php:148
+msgid "Review the design"
+msgstr "مراجعة التصميم"
+
+#: includes/class-wda-helpers.php:146
+msgid "The design file could not be uploaded. Please try again."
+msgstr "تعذر رفع ملف التصميم. حاول مرة أخرى."
+
+#: includes/class-wda-helpers.php:149
+msgid "The design file is too large. Maximum size is 10 MB."
+msgstr "ملف التصميم كبير جدًا. الحد الأقصى 10 ميغابايت."
+
+#: includes/class-wda-helpers.php:153
+msgid "Only JPG, PNG, GIF, WebP or PDF design files are allowed."
+msgstr "يُسمح فقط بملفات تصميم JPG أو PNG أو GIF أو WebP أو PDF."
+
+#: includes/class-wda-helpers.php:159
+msgid "That file does not look like a valid image or PDF."
+msgstr "لا يبدو هذا الملف صورة أو PDF صالحًا."
+
+#: includes/class-wda-helpers.php:193
+msgid "The design file could not be saved. Please try again."
+msgstr "تعذر حفظ ملف التصميم. حاول مرة أخرى."
+
+#: includes/class-wda-helpers.php:258
+msgid "Customer"
+msgstr "العميل"
+
+#: includes/class-wda-order-statuses.php:28
+#: includes/class-wda-order-statuses.php:75
+#: includes/class-wda-order-statuses.php:82
+msgid "Awaiting design review"
+msgstr "بانتظار مراجعة التصميم"
+
+#: includes/class-wda-order-statuses.php:34
+#, php-format
+msgid "Awaiting design review <span class=\"count\">(%s)</span>"
+msgid_plural "Awaiting design review <span class=\"count\">(%s)</span>"
+msgstr[0] "بانتظار مراجعة التصميم <span class=\"count\">(%s)</span>"
+msgstr[1] "بانتظار مراجعة التصميم <span class=\"count\">(%s)</span>"
+msgstr[2] "بانتظار مراجعة التصميم <span class=\"count\">(%s)</span>"
+msgstr[3] "بانتظار مراجعة التصميم <span class=\"count\">(%s)</span>"
+msgstr[4] "بانتظار مراجعة التصميم <span class=\"count\">(%s)</span>"
+msgstr[5] "بانتظار مراجعة التصميم <span class=\"count\">(%s)</span>"
+
+#: includes/class-wda-order-statuses.php:40
+#: includes/class-wda-order-statuses.php:76
+#: includes/class-wda-order-statuses.php:83
+msgid "Design revision requested"
+msgstr "طلب تعديل التصميم"
+
+#: includes/class-wda-order-statuses.php:46
+#, php-format
+msgid "Design revision requested <span class=\"count\">(%s)</span>"
+msgid_plural "Design revision requested <span class=\"count\">(%s)</span>"
+msgstr[0] "طلب تعديل التصميم <span class=\"count\">(%s)</span>"
+msgstr[1] "طلب تعديل التصميم <span class=\"count\">(%s)</span>"
+msgstr[2] "طلب تعديل التصميم <span class=\"count\">(%s)</span>"
+msgstr[3] "طلب تعديل التصميم <span class=\"count\">(%s)</span>"
+msgstr[4] "طلب تعديل التصميم <span class=\"count\">(%s)</span>"
+msgstr[5] "طلب تعديل التصميم <span class=\"count\">(%s)</span>"
+
+#: includes/class-wda-order-statuses.php:58
+#, php-format
+msgid "Design approved <span class=\"count\">(%s)</span>"
+msgid_plural "Design approved <span class=\"count\">(%s)</span>"
+msgstr[0] "تم اعتماد التصميم <span class=\"count\">(%s)</span>"
+msgstr[1] "تم اعتماد التصميم <span class=\"count\">(%s)</span>"
+msgstr[2] "تم اعتماد التصميم <span class=\"count\">(%s)</span>"
+msgstr[3] "تم اعتماد التصميم <span class=\"count\">(%s)</span>"
+msgstr[4] "تم اعتماد التصميم <span class=\"count\">(%s)</span>"
+msgstr[5] "تم اعتماد التصميم <span class=\"count\">(%s)</span>"
+
+#: includes/class-wda-product.php:28
+msgid "Requires design approval"
+msgstr "يتطلب اعتماد تصميم"
+
+#: includes/class-wda-product.php:29
+msgid ""
+"Customers must upload a design at checkout. The order waits for your review "
+"before production. Applies to all variations of this product."
+msgstr ""
+"يجب على العميل رفع تصميم عند إتمام الطلب. ينتظر الطلب مراجعتك قبل التنفيذ. "
+"ينطبق على كل تنويعات هذا المنتج."
+
+#: includes/class-wda-revision.php:53
+msgid "Security check failed. Please open the link from your email again."
+msgstr "فشل التحقق الأمني. افتح الرابط من بريدك مرة أخرى."
+
+#: includes/class-wda-revision.php:59
+msgid "Thank you. Your revised design was uploaded and is waiting for review."
+msgstr "شكرًا لك. تم رفع تصميمك المعدّل وهو بانتظار المراجعة."
+
+#: includes/class-wda-revision.php:72
+msgid ""
+"This upload link is invalid or has expired. Please contact the store for a "
+"new link."
+msgstr "رابط الرفع هذا غير صالح أو منتهٍ. تواصل مع المتجر للحصول على رابط جديد."
+
+#: includes/class-wda-revision.php:78
+#, php-format
+msgid "Order #%s"
+msgstr "الطلب #%s"
+
+#: includes/class-wda-revision.php:83
+msgid "Which item is this design for?"
+msgstr "لأي منتج هذا التصميم؟"
+
+#: includes/class-wda-revision.php:92
+msgid "Design file (JPG, PNG, GIF, WebP or PDF, max 10 MB)"
+msgstr "ملف التصميم (JPG أو PNG أو GIF أو WebP أو PDF، بحد أقصى 10 ميغابايت)"
+
+#: includes/class-wda-revision.php:94
+msgid "Upload design"
+msgstr "رفع التصميم"
+
+#: includes/class-wda-revision.php:119
+msgid "Please choose which item this design is for."
+msgstr "يرجى اختيار المنتج الخاص بهذا التصميم."
+
+#: includes/class-wda-revision.php:136
+msgid "Revised design uploaded by customer."
+msgstr "رفع العميل تصميمًا معدّلًا."
