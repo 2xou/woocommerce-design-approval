@@ -1,0 +1,35 @@
+/* WooCommerce Design Approval — admin order metabox. */
+.wda-versions {
+	margin: 0 0 1em;
+	padding: 0;
+	list-style: none;
+}
+.wda-versions li {
+	display: flex;
+	gap: 12px;
+	align-items: flex-start;
+	padding: 8px 0;
+	border-bottom: 1px solid #f0f0f1;
+}
+.wda-versions .wda-thumb {
+	width: 80px;
+	height: 80px;
+	object-fit: cover;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+.wda-meta {
+	color: #646970;
+	font-size: 12px;
+}
+.wda-history {
+	margin: 0 0 1em;
+	padding-inline-start: 1.2em;
+}
+.wda-history .wda-note {
+	color: #50575e;
+}
+.wda-actions .wda-reject {
+	color: #b3261e;
+	border-color: #b3261e;
+}
